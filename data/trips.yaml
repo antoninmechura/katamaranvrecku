@@ -1,0 +1,131 @@
+# Evidence plaveb SoulMate
+# stav: otevreno | plno | uzavreno | archiv
+# typ:  dovolena | tematicka-chlapy | pary | soukroma
+
+trips:
+
+  # === 2025 ===
+
+  - id: 2025-05-17-saronsky
+    nazev: Saronský záliv – jaro
+    typ: dovolena
+    od: 2025-05-17
+    do: 2025-05-23
+    destinace: Saronský záliv
+    trasa: Hydra, Ermioni, Nafplio
+    kapacita: 9
+    obsazenost: 8
+    stav: archiv
+    cena_kajuta_eur: 1381
+    naklady_os_eur: 350
+    pozvanka: trips/2025-05-17-saronsky.md
+
+  - id: 2025-08-02-naphlio
+    nazev: Nafplio – léto (David a Ivo)
+    typ: soukroma
+    od: 2025-08-02
+    do: 2025-08-09
+    destinace: Saronský záliv / Nafplio
+    kapacita: 10
+    obsazenost: 9
+    stav: archiv
+    poznamka: Soukromá plavba – David a Ivo s rodinami
+
+  - id: 2025-08-30-kykladey
+    nazev: Kyklády – pražáci 50+
+    typ: dovolena
+    od: 2025-08-30
+    do: 2025-09-05
+    destinace: Kyklády
+    kapacita: 8
+    obsazenost: 6
+    stav: archiv
+    cena_kajuta_eur: 1747
+
+  - id: 2025-10-18-rijen
+    nazev: Říjen – plavba
+    typ: dovolena
+    od: 2025-10-18
+    do: 2025-10-30
+    destinace: Řecko (upřesnit)
+    kapacita: 8
+    stav: archiv
+
+  # === 2026 ===
+
+  - id: 2026-05-02-saronsky
+    nazev: Saronský záliv – jaro
+    typ: dovolena
+    od: 2026-05-02
+    do: 2026-05-09
+    destinace: Saronský záliv
+    kapacita: 9
+    obsazenost: 6   # dle crewlistu: 6 osob + kapitán
+    stav: uzavreno
+    cena_kajuta_eur: 1381
+    naklady_os_eur: 350
+    crewlist: trips/2026-05-02-saronsky-crewlist.md
+
+  - id: 2026-05-09-saronsky-b
+    nazev: Saronský záliv – jaro B
+    typ: dovolena
+    od: 2026-05-09
+    do: 2026-05-16
+    destinace: Saronský záliv
+    kapacita: 9
+    stav: uzavreno
+    crewlist: trips/2026-05-09-saronsky-crewlist.md
+
+  - id: 2026-06-13-sporady
+    nazev: Mamma Mia – Sporády
+    typ: tematicka-chlapy     # první tématická plavba s Richardem – upřesnit
+    od: 2026-06-13
+    do: 2026-06-27
+    destinace: Sporády
+    trasa: Skopelos, Skiathos, Alonissos (Mamma Mia lokace)
+    kapacita: 10
+    obsazenost: 0
+    stav: otevreno
+    lektor: Richard Gonzor
+    cena_kajuta_eur: 1560
+    naklady_os_eur: 350
+    pozvanka: trips/2026-06-13-mamma-mia-sporady.md
+    crewlist: trips/2026-06-13-sporady-crewlist.md
+
+  - id: 2026-07-david
+    nazev: Červenec – David
+    typ: soukroma
+    od: 2026-07-01     # přesný datum upřesnit
+    destinace: Řecko (upřesnit)
+    stav: uzavreno
+    poznamka: Soukromá plavba
+    crewlist: trips/2026-07-david-crewlist.md
+
+  - id: 2026-10-23-rijen
+    nazev: Říjen – podzimní plavba
+    typ: dovolena
+    od: 2026-10-23
+    do: 2026-10-30
+    destinace: Řecko (upřesnit)
+    kapacita: 8
+    obsazenost: 0
+    stav: otevreno
+    crewlist: trips/2026-10-23-rijen-crewlist.md
+
+  # === Plánované tématické plavby pro chlapy (návrhy termínů) ===
+
+  - id: 2026-tbd-chlapy-1
+    nazev: "Plavba pro chlapy – MOJE SÍLA"
+    typ: tematicka-chlapy
+    od: null    # upřesnit s Richardem
+    do: null
+    destinace: Řecko (upřesnit)
+    kapacita: 8    # menší skupina = silnější zážitek
+    obsazenost: 0
+    stav: planovano
+    lektor: Richard Gonzor
+    tema: "Moje síla – propojení těla, mysli a duše"
+    poznamka: >
+      Tématická plavba pro muže s Richardem Gonzorem.
+      Formát: ranní ritual/cvičení, přednáška/workshop, odpoledne plavba a koupání,
+      večer sdílení u kotvy. Kombinace moře + osobní rozvoj.
