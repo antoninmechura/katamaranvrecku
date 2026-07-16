@@ -2,7 +2,7 @@
 
 **Autor návrhu:** Claude Sonnet 4.6  
 **Datum:** 2026-07-16  
-**Kontext:** Analýza dokumentů v `input/` (2025–2026)
+**Kontext:** Analýza dokumentů v `input/` (2025–2026) + web https://www.plavbastondou.cz/
 
 ---
 
@@ -215,10 +215,70 @@ Každá pozvánka = jedna stránka s:
 
 ---
 
+---
+
+## Tématické plavby pro chlapy (s Richardem Gonzorem)
+
+### Kontext
+
+Web plavbastondou.cz ukazuje, že projekt má historicky tři linie:
+1. **Plavba s Tondou** — přátelé, relax (stále aktivní)
+2. **Plavba s Richardem – Cesta šamana** — osobní rozvoj pro muže i ženy (zastaralé, neoferujeme)
+3. **Plavba s Ivem – Pro páry** — práce se vztahem (neaktivní)
+
+Nová linie: **Tématické plavby pro chlapy** — Tonda + Richard, cíleně pro muže.
+
+### Proč je to jiný produkt než klasická dovolená
+
+| | Klasická plavba | Tématická pro chlapy |
+|--|----------------|----------------------|
+| Cílová skupina | Kdokoliv | Muži |
+| Program | Moře, zátoky, taverny | Moře + ranní ritual + workshop |
+| Komunikace | „Pojďte si odpočinout" | „Vypni, dobij, srovnej si hlavu" |
+| Kapacita | 8–10 lidí | 6–8 (záměrně menší) |
+| Cena | Pronájem + náklady | Pronájem + náklady + honorář lektora |
+| Šablona | `templates/pozvanka.md` | `templates/pozvanka-chlapy.md` |
+
+### Cenový model pro tématické plavby
+
+Richard dostává honorář nad rámec ceny lodi. Doporučené řešení:
+- Tonda fakturuje loď a náklady standardně
+- Richard fakturuje svůj lektor fee zvlášť (nebo Tonda zahrne do celkové ceny a Richardovi pošle jeho část)
+- **Odhad přirážky za lektora:** 200–400 EUR/os (závisí na domluvě s Richardem)
+
+### Návrhy témat pro první sezónu
+
+| Téma | Obsah | Poznámka |
+|------|-------|----------|
+| **MOJE SÍLA** | Richardův program — tělo, mysl, duše | Přirozený start, Richard ho zná |
+| **Mužský kruh na moři** | Sdílení, rituál, příroda jako zrcadlo | Bez pomůcek, čistě atmosféra |
+| **Přerod** | Pro muže ve zlomovém životním období (50+) | Spojit s Krétou nebo Dodekanezy |
+| **Detox a pohyb** | Půst/lehká strava + ranní trénink s Richardem | Pro muže co chtějí fyzickou složku |
+
+### Co musí mít pozvánka pro chlapy (vs. klasická)
+
+- Jasně říct, že to **není seminář ani workshop** — to lidi odradí
+- Říct to jazykem chlapů: „vypni", „přestaneš řešit blbosti", „parta, se kterou se dá mluvit"
+- Zdůraznit moře jako prostředí — ne jako dopravu na workshop
+- Nezahlcovat detaily programu — „uvidíš až tam" funguje lépe než rozpis každé hodiny
+
+### Distribuce a marketing pro tématické plavby
+
+Na rozdíl od klasické plavby (Tondova síť přátel) je třeba oslovit nové lidi:
+- Richardova síť (lidé z programu MOJE SÍLA, jeho sociální sítě)
+- Specifická URL: `/trips/chlapy/` nebo `/pro-chlapy/`
+- Tón: kratší, razantnější, bez omlouvání
+- Vhodné kanály: Instagram (Richard), e-mailový seznam, osobní doporučení
+
+---
+
 ## Otevřené otázky pro Tondu
 
-1. **Doména:** Chceš vlastní doménu (soulmate-sailing.cz) nebo ti stačí github.io URL?
+1. **Doména:** Chceš vlastní doménu (soulmate-sailing.cz nebo plavbastondou.cz) nebo ti stačí github.io URL?
 2. **Soukromí:** Mají být pozvánky veřejné (kdokoliv s odkazem) nebo chceš nějakou ochranu heslem?
 3. **Crewlist:** Chceš generovat PDF crewlist přímo z dat, nebo stačí mít data v markdown a PDF generovat ručně?
 4. **Platby:** Chceš evidovat platby jen v YAML souboru, nebo napojit na Revolut/FIO API?
 5. **Fotky:** Odkud budou pocházet? Google Drive embed nebo uploadovat do repozitáře?
+6. **Richard:** Jaký bude honorář lektora? Fakturuje si sám, nebo přes tebe?
+7. **Termíny s Richardem:** Kdy chcete první plavbu pro chlapy? Máte domluvený termín?
+8. **plavbastondou.cz:** Chceš starý web zachovat, přesměrovat na nový, nebo ho smazat?

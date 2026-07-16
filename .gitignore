@@ -1,0 +1,5 @@
+.DS_Store
+web/site/
+.env
+__pycache__/
+*.pyc

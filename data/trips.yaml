@@ -101,31 +101,32 @@ trips:
     poznamka: Soukromá plavba
     crewlist: trips/2026-07-david-crewlist.md
 
-  - id: 2026-10-23-rijen
-    nazev: Říjen – podzimní plavba
-    typ: dovolena
+  - id: 2026-10-23-chlapy
+    nazev: "Podzim pro chlapy – MOJE SÍLA"
+    typ: tematicka-chlapy
     od: 2026-10-23
     do: 2026-10-30
-    destinace: Řecko (upřesnit)
+    destinace: Řecko (upřesnit s Richardem)
     kapacita: 8
     obsazenost: 0
     stav: otevreno
-    crewlist: trips/2026-10-23-rijen-crewlist.md
-
-  # === Plánované tématické plavby pro chlapy (návrhy termínů) ===
-
-  - id: 2026-tbd-chlapy-1
-    nazev: "Plavba pro chlapy – MOJE SÍLA"
-    typ: tematicka-chlapy
-    od: null    # upřesnit s Richardem
-    do: null
-    destinace: Řecko (upřesnit)
-    kapacita: 8    # menší skupina = silnější zážitek
-    obsazenost: 0
-    stav: planovano
     lektor: Richard Gonzor
     tema: "Moje síla – propojení těla, mysli a duše"
-    poznamka: >
-      Tématická plavba pro muže s Richardem Gonzorem.
-      Formát: ranní ritual/cvičení, přednáška/workshop, odpoledne plavba a koupání,
-      večer sdílení u kotvy. Kombinace moře + osobní rozvoj.
+    cena_kajuta_eur: 1105     # podzimní sezóna (off-peak)
+    naklady_os_eur: 350
+    honorar_lektor_os_eur: 300  # upřesnit s Richardem
+    pozvanka: trips/2026-10-23-chlapy.md
+    crewlist: trips/2026-10-23-rijen-crewlist.md
+
+  - id: 2026-10-30-smisena
+    nazev: "Podzimní smíšená plavba"
+    typ: dovolena
+    od: 2026-10-30
+    do: 2026-11-06
+    destinace: Řecko (upřesnit)
+    kapacita: 10
+    obsazenost: 0
+    stav: otevreno
+    cena_kajuta_eur: 1105     # podzimní sezóna (off-peak)
+    naklady_os_eur: 350
+    pozvanka: trips/2026-10-30-smisena.md

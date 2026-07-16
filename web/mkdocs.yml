@@ -1,0 +1,49 @@
+site_name: Plavba s Tondou
+site_url: https://www.plavbastondou.cz
+site_description: Plavby na katamaránu SoulMate v Řecku – Tonda Měchura
+site_author: Antonín Měchura
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: cs
+  palette:
+    - scheme: default
+      primary: blue
+      accent: cyan
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+
+nav:
+  - Úvod: index.md
+  - Plavby:
+    - Přehled: plavby/index.md
+    - "Podzim pro chlapy 2026": plavby/2026-10-23-chlapy.md
+    - "Podzimní plavba 2026": plavby/2026-10-30-smisena.md
+    - "Mamma Mia – Sporády 2026": plavby/2026-06-13-sporady.md
+  - Loď SoulMate: lod/soulmate.md
+  - Tým: lod/tym.md
+
+plugins:
+  - search:
+      lang: cs
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - admonition
+  - pymdownx.superfences
+
+extra:
+  social:
+    - icon: fontawesome/brands/whatsapp
+      link: "https://wa.me/420605206526"
+      name: WhatsApp
