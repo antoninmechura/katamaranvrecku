@@ -3,6 +3,12 @@
 **Kotviště:** Olympic Marina, Lavrion, Řecko – molo P2  
 **Charter:** [Multihull Yachting](https://www.multihull-yachting.com/en/yacht/Lagoon-450-4-+-2-cab.-SoulMate/6113367/)
 
+<div class="sm-photo-grid">
+  <img src="../../assets/images/soulmate-ext.jpg" alt="SoulMate v přístavu">
+  <img src="../../assets/images/salon.jpeg" alt="Salón a kuchyně">
+  <img src="../../assets/images/cabin.jpeg" alt="Kajuta">
+</div>
+
 ## Loď v číslech
 
 | Parametr | Hodnota |
@@ -33,11 +39,11 @@
 
 ## Program týdne
 
-- **Sobota:** Příjezd do Lavrionu, nákup potravin, ubytování na lodi
-- **Neděle ráno:** Vyplutí
-- **Pondělí–čtvrtek:** Plavba, kotvení v zálivech a přístavech
-- **Pátek 15:00:** Návrat do Olympic Marina Lavrion
-- **Sobota 10:00:** Opuštění lodi (nejpozději)
+- **Neděle:** Příjezd do Lavrionu, nákup potravin, ubytování na lodi
+- **Pondělí ráno:** Vyplutí
+- **Úterý–pátek:** Plavba, kotvení v zálivech a přístavech
+- **Sobota:** Návrat do Olympic Marina Lavrion
+- **Neděle 10:00:** Opuštění lodi (nejpozději)
 
 ## Co s sebou
 
@@ -70,5 +76,5 @@ Balte do **jedné cestovní tašky** (na lodi není místo na velké kufry).
 ## Kapitán
 
 **Antonín (Tonda) Měchura**  
-E-mail: amechura@outlook.cz | Tel: +420 605 206 526  
+E-mail: amechura@outlook.cz  
 Služby kapitána poskytovány **zdarma** — platíte pouze pronájem lodi a provozní náklady.
