@@ -1,0 +1,92 @@
+{% extends "main.html" %}
+
+{% block tabs %}{{ super() }}{% endblock %}
+
+{% block hero %}
+<div class="sm-hero">
+  <div class="sm-hero__content">
+    <span class="sm-hero__tag">Katamarán SoulMate · Řecko</span>
+    <h1 class="sm-hero__title">Plav. Zastav se.<br>Vrať se jiný.</h1>
+    <p class="sm-hero__sub">Skupinové plavby v Řecku na Lagoon 450F. Kapitán zdarma.<br>Platíš jen pronájem lodi a provozní náklady.</p>
+    <div class="sm-hero__cta">
+      <a href="plavby/" class="sm-btn sm-btn--primary">Zobrazit plavby</a>
+      <a href="mailto:amechura@outlook.cz" class="sm-btn sm-btn--outline">Napsat Tondovi</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="sm-section">
+  <h2 class="sm-section__title">Aktuální plavby 2026</h2>
+  <div class="sm-cards">
+
+    <a class="sm-card sm-card--chlapy" href="plavby/2026-10-23-chlapy/">
+      <div class="sm-card__badge">Pro muže</div>
+      <div class="sm-card__body">
+        <div class="sm-card__date">23.–30. října 2026</div>
+        <h3 class="sm-card__title">Podzim pro chlapy – MOJE SÍLA</h3>
+        <p class="sm-card__desc">S Richardem Gonzorem. Týden na moři, kde přestaneš řešit blbosti. Pohyb, rozhovory, parta.</p>
+        <div class="sm-card__meta">
+          <span>👥 8 mužů max.</span>
+          <span>💶 ~900 EUR + letenka</span>
+        </div>
+      </div>
+      <div class="sm-card__footer">Zjistit víc →</div>
+    </a>
+
+    <a class="sm-card sm-card--smisena" href="plavby/2026-10-30-smisena/">
+      <div class="sm-card__badge">Smíšená</div>
+      <div class="sm-card__body">
+        <div class="sm-card__date">30. 10. – 6. 11. 2026</div>
+        <h3 class="sm-card__title">Podzimní plavba 2026</h3>
+        <p class="sm-card__desc">Klasická dovolená na katamaránu. Řecké zátoky, teplé moře, dobrá parta. Bez zkušeností.</p>
+        <div class="sm-card__meta">
+          <span>👥 10 osob max.</span>
+          <span>💶 ~700 EUR + letenka</span>
+        </div>
+      </div>
+      <div class="sm-card__footer">Zjistit víc →</div>
+    </a>
+
+  </div>
+</div>
+
+<div class="sm-why">
+  <div class="sm-why__grid">
+    <div class="sm-why__item">
+      <div class="sm-why__icon">⛵</div>
+      <h3>Lagoon 450F</h3>
+      <p>Katamarán pro 10 osob. Stabilní, prostorný, s kokpitem kde se sejde celá posádka.</p>
+    </div>
+    <div class="sm-why__item">
+      <div class="sm-why__icon">🧭</div>
+      <h3>Kapitán zdarma</h3>
+      <p>Tonda se stará o navigaci, kotvení a trasu. Platíš jen loď a provoz — ne honorář.</p>
+    </div>
+    <div class="sm-why__item">
+      <div class="sm-why__icon">🏛️</div>
+      <h3>Řecko, jak ho neznáš</h3>
+      <p>Zátoky bez turistů, taverna u mola, západ slunce na moři. Itinerář podle počasí a nálady.</p>
+    </div>
+    <div class="sm-why__item">
+      <div class="sm-why__icon">🤝</div>
+      <h3>Parta na míru</h3>
+      <p>Malé skupiny. Buď přijedeš sám a odjedeš s přáteli, nebo přivedeš svoji partu.</p>
+    </div>
+  </div>
+</div>
+
+<div class="sm-contact">
+  <div class="sm-contact__inner">
+    <h2>Máš otázku? Napiš.</h2>
+    <p>Tonda odpoví osobně. Žádný automat, žádné call centrum.</p>
+    <div class="sm-contact__links">
+      <a href="mailto:amechura@outlook.cz">✉️ amechura@outlook.cz</a>
+      <a href="https://wa.me/420605206526">💬 WhatsApp +420 605 206 526</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block footer %}{{ super() }}{% endblock %}
