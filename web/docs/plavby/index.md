@@ -2,15 +2,15 @@
 
 ## Otevřené termíny 2026
 
-### Tématické plavby
+### Pro chlapy
 
-- [**Podzim pro chlapy – MOJE SÍLA**](2026-10-23-chlapy/) — 25. října – 1. listopadu 2026  
-  S Richardem Gonzorem. Pro muže kteří potřebují vypnout a dobít.
+- [**Řecko all inclusive — boutique plavba pro chlapy**](2026-10-23-chlapy/) — 25. října – 1. listopadu 2026  
+  S Richardem Gonzorem. Boutique plavba pro 4–6 mužů. O vše je postaráno.
 
-### Plavby za silnými místy
+### Smíšená plavba
 
-- [**Za silnými místy řeckých ostrovů**](2026-10-30-smisena/) — 1.–8. listopadu 2026  
-  Zátoky, staré chrámy, podzimní moře. Bez davů.
+- [**Týden svobody mezi řeckými ostrovy**](2026-10-30-smisena/) — 1.–8. listopadu 2026  
+  Moře, ostrovy, koupání, dobrodružství a lehkost. Bez tlaku, bez spěchu.
 
 ### Jen pro zvané
 
