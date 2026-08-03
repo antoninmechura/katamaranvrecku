@@ -3,3 +3,4 @@ web/site/
 .env
 __pycache__/
 *.pyc
+input/images/*
