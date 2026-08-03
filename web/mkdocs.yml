@@ -36,8 +36,8 @@ nav:
   - Úvod: index.md
   - Plavby:
     - Přehled: plavby/index.md
-    - "Podzim pro chlapy – 25.10.–1.11.": plavby/2026-10-23-chlapy.md
-    - "Za silnými místy – 1.–8.11.": plavby/2026-10-30-smisena.md
+    - "Podzim pro chlapy – 25.10.–1.11.": plavby/2026-10-23-chlapy/index.html
+    - "Za silnými místy – 1.–8.11.": plavby/2026-10-30-smisena/index.html
     - "Závěr sezóny – jen pro zvané": plavby/2026-11-08-kamaradi.md
     - "Mamma Mia – Sporády 2026": plavby/2026-06-13-sporady.md
   - Loď SoulMate: lod/soulmate.md

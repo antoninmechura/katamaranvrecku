@@ -4,12 +4,12 @@
 
 ### Tématické plavby
 
-- [**Podzim pro chlapy – MOJE SÍLA**](2026-10-23-chlapy.md) — 25. října – 1. listopadu 2026  
+- [**Podzim pro chlapy – MOJE SÍLA**](2026-10-23-chlapy/) — 25. října – 1. listopadu 2026  
   S Richardem Gonzorem. Pro muže kteří potřebují vypnout a dobít.
 
 ### Plavby za silnými místy
 
-- [**Za silnými místy řeckých ostrovů**](2026-10-30-smisena.md) — 1.–8. listopadu 2026  
+- [**Za silnými místy řeckých ostrovů**](2026-10-30-smisena/) — 1.–8. listopadu 2026  
   Zátoky, staré chrámy, podzimní moře. Bez davů.
 
 ### Jen pro zvané
