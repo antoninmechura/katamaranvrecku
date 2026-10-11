@@ -1,0 +1,12 @@
+{
+	"mcpServers": {
+		"taita": {
+			"type": "http",
+			"url": "http://192.168.4.210:8081/mcp",
+			"headers": {
+				"X-Instance-Key": "taita",
+				"X-Agent-Key": "${TAITA_AGENT_KEY:-}"
+			}
+		}
+	}
+}
