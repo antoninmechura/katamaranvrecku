@@ -68,14 +68,43 @@
   .card p{color:#d6e4ee}
   .card .quote{font-family:Fraunces,serif;font-style:italic;margin-top:14px;color:var(--white)}
   .card .photo{border-radius:0;box-shadow:none;aspect-ratio:16/10}
-  .card.richard .photo{background:linear-gradient(135deg,var(--navy-3),var(--navy-2));display:flex;align-items:center;justify-content:center}
-  .card.richard .photo span{font-family:Fraunces,serif;font-size:4.5rem;color:var(--gold-soft);opacity:.85}
+  .team{margin-top:40px;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:16/9;box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+  .team img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .team figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 28px 22px;background:linear-gradient(180deg,transparent,rgba(11,37,53,.85));font-family:Fraunces,serif;font-style:italic;font-size:1.15rem}
+  .crew-grid .card{display:flex;flex-direction:column}
 
   /* day */
   .day-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
   .step{background:var(--white);border-radius:var(--radius);padding:26px 22px;border-top:4px solid var(--sea)}
   .step .time{font-family:Fraunces,serif;font-size:1.25rem;color:var(--navy);margin-bottom:8px}
   .step p{font-size:.96rem;color:var(--muted)}
+
+  /* greece */
+  .greece{background:var(--white)}
+  .greece-top{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+  .greece-top p+p{margin-top:1em}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .fact{border-left:3px solid var(--sea);padding:2px 0 2px 16px}
+  .fact b{display:block;font-family:Fraunces,serif;font-size:2rem;color:var(--navy);font-weight:600;line-height:1.1}
+  .fact span{font-size:.9rem;color:var(--muted)}
+  .strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 18px;margin:48px 0 0;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .strip figure{flex:0 0 auto;scroll-snap-align:center;position:relative;border-radius:var(--radius);overflow:hidden;height:clamp(220px,34vw,380px)}
+  .strip img{height:100%;width:auto;max-width:none}
+  .strip figcaption,.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:var(--white);font-size:.92rem;background:linear-gradient(180deg,transparent,rgba(11,37,53,.8))}
+  .strip-hint{font-size:.85rem;color:var(--muted);text-align:center}
+  .places{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+  .places figure{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:3/4}
+  .places img{width:100%;height:100%;object-fit:cover}
+  .places figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:var(--white);font-size:.85rem;line-height:1.35;background:linear-gradient(180deg,transparent,rgba(11,37,53,.85))}
+  .places figcaption b{display:block;font-family:Fraunces,serif;font-size:1.05rem;font-weight:600}
+
+  /* life on board mosaic */
+  .mosaic{columns:3 260px;column-gap:16px;margin-top:44px}
+  .mosaic figure{break-inside:avoid;margin-bottom:16px;position:relative;border-radius:var(--radius);overflow:hidden}
+  .mosaic img{width:100%;height:auto}
+  .pano-wide{margin-top:16px;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:7/2}
+  .pano-wide img{width:100%;height:100%;object-fit:cover}
+  .pano-wide figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 22px 14px;color:var(--white);font-size:.95rem;background:linear-gradient(180deg,transparent,rgba(11,37,53,.8))}
 
   /* banner */
   .banner{min-height:420px;background:url(img/sea.jpg) center/cover no-repeat;display:flex;align-items:center;color:var(--white);position:relative}
@@ -157,7 +186,10 @@
 
   @media (max-width:860px){
     section{padding:64px 0}
-    .intro-grid,.crew-grid,.route-grid,.two{grid-template-columns:1fr;gap:28px}
+    .intro-grid,.crew-grid,.route-grid,.two,.greece-top{grid-template-columns:1fr;gap:28px}
+    .places{grid-template-columns:repeat(2,1fr)}
+    .places figure:last-child{grid-column:1/-1;aspect-ratio:16/10}
+    .pano-wide{aspect-ratio:2/1}
     .day-grid,.specs{grid-template-columns:1fr 1fr}
     .incl-grid,.gtk-grid{grid-template-columns:1fr}
     .intro .photo{aspect-ratio:4/3}
@@ -206,14 +238,55 @@
   </div>
 </section>
 
+<section class="greece">
+  <div class="wrap">
+    <div class="greece-top">
+      <div>
+        <div class="eyebrow">Why Greece</div>
+        <h2>The best sailing playground in Europe</h2>
+        <p class="lead">Thousands of islands, a few hours apart. Clear water, steady sun, and a sea that has been sailed for three thousand years.</p>
+        <p>In Greece the next island is almost always in sight. That means short, easy passages, a new harbour or bay every day, and plenty of time for swimming, exploring and long lunches. The water is so clear that you can watch your anchor settle on the sand five metres down.</p>
+        <p>Ashore, it is the Greece of postcards and of real life at once: whitewashed villages, fishermen mending nets, grandmothers selling honey, and tavernas where the owner tells you what came in on the boat that morning. Greeks call their hospitality <em>filoxenia</em>, "love of strangers", and you will feel it in every harbour.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>6,000</b><span>islands and islets, about 200 of them inhabited</span></div>
+        <div class="fact"><b>300</b><span>sunny days a year, give or take</span></div>
+        <div class="fact"><b>15 min</b><span>from our marina to the Temple of Poseidon at Cape Sounion</span></div>
+        <div class="fact"><b>2–4 h</b><span>typical sail from one island to the next</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-label="Panoramas from our sailing weeks">
+    <figure><img src="img/g-hydra.jpg" alt="Panorama of Hydra harbour" loading="lazy"><figcaption>Hydra harbour at golden hour, an island with no cars</figcaption></figure>
+    <figure><img src="img/g-bay.jpg" alt="Turquoise anchorage below a rocky headland" loading="lazy"><figcaption>Lunch stop: turquoise water, nobody else around</figcaption></figure>
+    <figure><img src="img/g-kythnos.jpg" alt="Kolona sandbar on Kythnos seen from a taverna" loading="lazy"><figcaption>Kolona, Kythnos: a sandbar between two bays, dinner with a view</figcaption></figure>
+    <figure><img src="img/g-island.jpg" alt="Clear water around a small rocky island" loading="lazy"><figcaption>Anchored off a small island in the Saronic Gulf</figcaption></figure>
+    <figure><img src="img/g-cliffs.jpg" alt="Steep cliffs above a white pebble beach" loading="lazy"><figcaption>Cliffs and a pebble beach you can only reach by boat</figcaption></figure>
+    <figure><img src="img/g-sunset.jpg" alt="Sunset over a quiet anchorage" loading="lazy"><figcaption>Sunset at anchor, the best seat is on the trampoline</figcaption></figure>
+  </div>
+  <p class="strip-hint">← swipe for more →</p>
+  <div class="wrap">
+    <div class="places">
+      <figure><img src="img/g-sounion.jpg" alt="Temple of Poseidon at Cape Sounion" loading="lazy"><figcaption><b>Cape Sounion</b>Temple of Poseidon, right next to Lavrion</figcaption></figure>
+      <figure><img src="img/g-hydra-town.jpg" alt="Hydra town and harbour from above" loading="lazy"><figcaption><b>Hydra</b>Stone mansions and donkeys instead of cars</figcaption></figure>
+      <figure><img src="img/g-alley.jpg" alt="Narrow island alley with bougainvillea" loading="lazy"><figcaption><b>Island villages</b>Bougainvillea, alleys and evening walks</figcaption></figure>
+      <figure><img src="img/g-nafplio.jpg" alt="View over Nafplio from the Palamidi fortress" loading="lazy"><figcaption><b>Nafplio</b>Greece's first capital, seen from its fortress</figcaption></figure>
+      <figure><img src="img/g-beach.jpg" alt="SoulMate anchored off a hidden beach below cliffs" loading="lazy"><figcaption><b>Hidden beaches</b>SoulMate alone below the cliffs</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="crew">
   <div class="wrap">
     <div class="eyebrow">Your crew</div>
     <h2>Two people who know these waters</h2>
     <p class="lead">A captain who doubles as your local guide, and a deck hand who teaches you the ropes.</p>
+    <figure class="team">
+      <img src="img/crew.jpg" alt="Tonda and Richard at breakfast in a Greek harbour café" loading="lazy">
+      <figcaption>Tonda &amp; Richard, breakfast before casting off</figcaption>
+    </figure>
     <div class="crew-grid">
       <article class="card">
-        <div class="photo"><img src="img/tonda-sunset.jpg" alt="Captain Tonda at sunset" loading="lazy"></div>
         <div class="body">
           <div class="role">Captain &amp; local guide</div>
           <h3>Antonín (Tonda) Měchura</h3>
@@ -222,7 +295,6 @@
         </div>
       </article>
       <article class="card richard">
-        <div class="photo"><span>RG</span></div>
         <div class="body">
           <div class="role">Deck hand &amp; coach</div>
           <h3>Richard Gonzor</h3>
@@ -244,6 +316,21 @@
       <div class="step"><div class="time">Afternoon</div><p>Anchor, snorkel, paddle, explore a village, or nap in the shade of the trampoline.</p></div>
       <div class="step"><div class="time">Evening</div><p>A harbour taverna or dinner cooked on board, then the stars over a quiet anchorage.</p></div>
     </div>
+    <div class="mosaic">
+      <figure><img src="img/b-crew-bow.jpg" alt="Crew taking a selfie on the bow at sunset" loading="lazy"><figcaption>The crew on the bow, end of a sailing day</figcaption></figure>
+      <figure><img src="img/b-stretch.jpg" alt="Guest stretching in the cockpit in the morning" loading="lazy"><figcaption>Morning stretch before breakfast</figcaption></figure>
+      <figure><img src="img/b-helm.jpg" alt="Guest steering at the helm" loading="lazy"><figcaption>Your turn at the helm</figcaption></figure>
+      <figure><img src="img/b-cake.jpg" alt="Guest holding a homemade cake in the galley" loading="lazy"><figcaption>Yes, you can bake a cake in the galley</figcaption></figure>
+      <figure><img src="img/b-trampoline.jpg" alt="Bare feet on the trampoline while sailing" loading="lazy"><figcaption>Office of the day: the trampoline</figcaption></figure>
+      <figure><img src="img/b-anchor.jpg" alt="SoulMate at anchor with a kayak nearby" loading="lazy"><figcaption>At anchor, kayak and paddle board ready</figcaption></figure>
+      <figure><img src="img/b-cooking.jpg" alt="Cooking dinner in the galley" loading="lazy"><figcaption>Dinner on board, everyone takes a turn</figcaption></figure>
+      <figure><img src="img/b-taverna.jpg" alt="Crew at a seaside taverna table" loading="lazy"><figcaption>Long lunch at a harbour taverna</figcaption></figure>
+      <figure><img src="img/b-sunset-sail.jpg" alt="Sailing into the sunset" loading="lazy"><figcaption>Sailing into the evening</figcaption></figure>
+      <figure><img src="img/b-sailing.jpg" alt="View forward from the trampoline under sail" loading="lazy"><figcaption>Full sails, flat deck: a catamaran doesn't heel</figcaption></figure>
+      <figure><img src="img/b-hike.jpg" alt="Crew on a hilltop above Hydra" loading="lazy"><figcaption>Shore hike above Hydra</figcaption></figure>
+    </div>
+    <figure class="pano-wide"><img src="img/b-bow.jpg" alt="Guests sunbathing on the bow while sailing past island cliffs" loading="lazy"><figcaption>Sunbathing on the foredeck while we sail past the islands</figcaption></figure>
+    <figure class="pano-wide"><img src="img/b-rainbow.jpg" alt="Guest sitting on the bow watching a rainbow over an island" loading="lazy"><figcaption>Quiet moment on the bow after a summer shower</figcaption></figure>
   </div>
 </section>
 
