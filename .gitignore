@@ -3,4 +3,5 @@ web/site/
 .env
 __pycache__/
 *.pyc
-input/images/*.wrangler/
+input/images/*
+.wrangler/
