@@ -130,3 +130,22 @@ trips:
     cena_kajuta_eur: 1105     # podzimní sezóna (off-peak)
     naklady_os_eur: 350
     pozvanka: trips/2026-10-30-smisena.md
+
+  # === 2028 ===
+
+  - id: 2028-usa-offer
+    nazev: "Sail Greece as Crew – nabídka pro klienta z USA"
+    typ: soukroma
+    od: 2028-06-10     # varianty: 3./10./17. 6. nebo 7./14. 10. 2028 – čeká na výběr klienta
+    destinace: Kyklády (červen) / Saronský + Argolský záliv (říjen)
+    kapacita: 8        # 6 hostů ve 3 kajutách + volitelně 2 v příďových kajutkách; posádka ve 4. kajutě
+    obsazenost: 0
+    stav: otevreno
+    lektor: Richard Gonzor   # role: deck hand
+    cena_os_eur_cerven: 2005   # 2190 pro týden od 17. 6.
+    cena_os_eur_rijen: 1720
+    cena_prid_kajuta_os_eur: { cerven: 1405, cerven_od_17_6: 1535, rijen: 1205 }  # sleva 30 %, bez vlastní toalety
+    naklady_os_eur: 350
+    honorar_posadka_den_eur: 180  # kapitán i guide, každý 180 €/den × 7 dní = 2 520 € → 420 € na hosta (6 hostů)
+    poznamka: Ceny podle ceníku 2026 bez slevy pro majitele; ověřit ceník 2028 u Multihull Yachting
+    pozvanka: trips/2028-usa-offer.md
