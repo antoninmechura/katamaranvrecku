@@ -149,3 +149,15 @@ trips:
     honorar_posadka_den_eur: 180  # kapitán i guide, každý 180 €/den × 7 dní = 2 520 € → 420 € na hosta (6 hostů)
     poznamka: Ceny podle ceníku 2026 bez slevy pro majitele; ověřit ceník 2028 u Multihull Yachting
     pozvanka: trips/2028-usa-offer.md
+  - id: 2028-usa-offer-adel
+    nazev: "Greece, Fully Crewed – full-service varianta pro klienta z USA (Adel)"
+    typ: soukroma
+    od: 2028-06-10     # stejné varianty termínů jako 2028-usa-offer – čeká na výběr klienta
+    destinace: Kyklády (červen) / Saronský + Argolský záliv (říjen)
+    lod: Adel          # Lagoon 55 (2023), sesterská loď, majitel Tomáš Kapička (Altumare), Olympic Marina Lavrion
+    kapacita: 8        # 4 dvoulůžkové kajuty s koupelnou; posádka (kapitán, kuchař, hosteska) má vlastní kajutu
+    obsazenost: 0
+    stav: otevreno
+    cena_lod_tyden_eur: null    # TODO doplnit od Altumare (cena za loď s posádkou + APA/provisioning)
+    poznamka: Full service – kapitán Panagiotis, kuchař Michalis, hosteska. Ceny v nabídce zatím "doplnit"; Tonda ani Richard v nabídce nevystupují.
+    pozvanka: trips/2028-usa-offer-adel.md

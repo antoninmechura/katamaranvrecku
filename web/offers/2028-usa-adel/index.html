@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b2535">
+<title>Greece, Fully Crewed · Adel 2028</title>
+<meta name="description" content="A week of full service aboard the Lagoon 55 catamaran Adel: captain, chef and hostess. A private offer for June or October 2028 in the Cyclades or the Saronic Gulf.">
+<meta property="og:title" content="Greece, fully crewed – a week aboard Adel">
+<meta property="og:description" content="Lagoon 55 catamaran with captain, chef and hostess · June or October 2028">
+<meta property="og:image" content="img/adel-ext.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b2535; --navy-2:#163d55; --navy-3:#1f5876;
+    --sand:#f6efe2; --sand-2:#ece2cf; --ink:#13232e; --muted:#5a6b76;
+    --gold:#e2a93b; --gold-soft:#f3c76c; --sea:#2f9fb5; --white:#fff;
+    --radius:18px; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+  h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:.6em}
+  h3{font-size:1.3rem;margin-bottom:.35em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  section{padding:88px 0}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sea);margin-bottom:14px}
+  .lead{font-size:1.18rem;color:var(--muted);max-width:680px}
+
+  /* hero */
+  .hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:var(--white);
+    background:linear-gradient(180deg,rgba(11,37,53,.15) 0%,rgba(11,37,53,.25) 45%,rgba(11,37,53,.88) 100%),url(img/adel-ext.jpg) center 40%/cover no-repeat}
+  .hero .wrap{padding-bottom:72px;width:100%}
+  .tag{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 16px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px;backdrop-filter:blur(4px)}
+  .hero h1{font-size:clamp(2.6rem,7vw,5rem);max-width:820px}
+  .hero h1 em{font-style:italic;font-weight:400;color:var(--gold-soft)}
+  .hero p{font-size:1.2rem;max-width:600px;margin-top:20px;opacity:.92}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:34px;font-size:.95rem}
+  .hero-meta b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7;font-weight:500}
+  .btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;text-decoration:none;padding:15px 28px;border-radius:999px;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px);background:var(--gold-soft)}
+  .btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+  .hero .btn{margin-top:36px}
+
+  /* intro */
+  .intro{background:var(--sand)}
+  .intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .intro p+p{margin-top:1em}
+  .intro .big{font-family:Fraunces,serif;font-size:clamp(1.5rem,3vw,2rem);line-height:1.3;color:var(--navy);margin-bottom:24px}
+  .photo{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px -20px rgba(11,37,53,.45)}
+  .photo img{width:100%;height:100%;object-fit:cover}
+  .intro .photo{aspect-ratio:4/5}
+
+  /* crew */
+  .crew{background:var(--navy);color:var(--white)}
+  .crew .eyebrow{color:var(--gold-soft)}
+  .crew .lead{color:#c9dbe8}
+  .crew-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+  .card{background:var(--navy-2);border-radius:var(--radius);overflow:hidden}
+  .card .body{padding:28px}
+  .card .role{color:var(--gold-soft);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
+  .card p{color:#d6e4ee}
+  .card .quote{font-family:Fraunces,serif;font-style:italic;margin-top:14px;color:var(--white)}
+  .card .photo{border-radius:0;box-shadow:none;aspect-ratio:16/10}
+  .team{margin-top:40px;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:16/9;box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+  .team img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .team figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 28px 22px;background:linear-gradient(180deg,transparent,rgba(11,37,53,.85));font-family:Fraunces,serif;font-style:italic;font-size:1.15rem}
+  .crew-grid .card{display:flex;flex-direction:column}
+
+  /* day */
+  .day-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+  .step{background:var(--white);border-radius:var(--radius);padding:26px 22px;border-top:4px solid var(--sea)}
+  .step .time{font-family:Fraunces,serif;font-size:1.25rem;color:var(--navy);margin-bottom:8px}
+  .step p{font-size:.96rem;color:var(--muted)}
+
+  /* greece */
+  .greece{background:var(--white)}
+  .greece-top{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+  .greece-top p+p{margin-top:1em}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .fact{border-left:3px solid var(--sea);padding:2px 0 2px 16px}
+  .fact b{display:block;font-family:Fraunces,serif;font-size:2rem;color:var(--navy);font-weight:600;line-height:1.1}
+  .fact span{font-size:.9rem;color:var(--muted)}
+  .strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 18px;margin:48px 0 0;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .strip figure{flex:0 0 auto;scroll-snap-align:center;position:relative;border-radius:var(--radius);overflow:hidden;height:clamp(220px,34vw,380px)}
+  .strip img{height:100%;width:auto;max-width:none}
+  .strip figcaption,.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:var(--white);font-size:.92rem;background:linear-gradient(180deg,transparent,rgba(11,37,53,.8))}
+  .strip-hint{font-size:.85rem;color:var(--muted);text-align:center}
+  .places{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+  .places figure{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:3/4}
+  .places img{width:100%;height:100%;object-fit:cover}
+  .places figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:var(--white);font-size:.85rem;line-height:1.35;background:linear-gradient(180deg,transparent,rgba(11,37,53,.85))}
+  .places figcaption b{display:block;font-family:Fraunces,serif;font-size:1.05rem;font-weight:600}
+
+  /* life on board mosaic */
+  .mosaic{columns:3 260px;column-gap:16px;margin-top:44px}
+  .mosaic figure{break-inside:avoid;margin-bottom:16px;position:relative;border-radius:var(--radius);overflow:hidden}
+  .mosaic img{width:100%;height:auto}
+  .pano-wide{margin-top:16px;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:7/2}
+  .pano-wide img{width:100%;height:100%;object-fit:cover}
+  .pano-wide figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 22px 14px;color:var(--white);font-size:.95rem;background:linear-gradient(180deg,transparent,rgba(11,37,53,.8))}
+
+  /* banner */
+  .banner{min-height:420px;background:url(img/sea.jpg) center/cover no-repeat;display:flex;align-items:center;color:var(--white);position:relative}
+  .banner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,37,53,.85),rgba(11,37,53,.2))}
+  .banner .wrap{position:relative}
+  .banner blockquote{font-family:Fraunces,serif;font-size:clamp(1.6rem,3.6vw,2.5rem);max-width:640px;line-height:1.3}
+  .banner cite{display:block;margin-top:16px;font-family:Manrope,sans-serif;font-style:normal;font-size:.95rem;opacity:.8}
+
+  /* routes */
+  .routes{background:var(--sand-2)}
+  .route-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+  .route{background:var(--white);border-radius:var(--radius);padding:34px}
+  .route .badge{display:inline-block;background:var(--navy);color:var(--gold-soft);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .route .path{font-weight:700;color:var(--navy-3);margin:10px 0 12px;font-size:.98rem}
+  .route p{color:var(--muted)}
+  .note{font-size:.92rem;color:var(--muted);margin-top:22px}
+
+  /* boat */
+  .boat-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+  .boat-grid .photo.wide{grid-column:1/-1;aspect-ratio:21/7}
+  .boat-grid .photo{aspect-ratio:3/2}
+  .specs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+  .spec{border-left:3px solid var(--gold);padding:4px 0 4px 16px}
+  .spec b{display:block;font-family:Fraunces,serif;font-size:1.6rem;color:var(--navy);font-weight:600}
+  .spec span{font-size:.9rem;color:var(--muted)}
+
+  /* pricing */
+  .pricing{background:var(--navy);color:var(--white)}
+  .pricing .eyebrow{color:var(--gold-soft)}
+  .pricing .lead{color:#c9dbe8}
+  .table-wrap{overflow-x:auto;margin-top:36px;border-radius:var(--radius);background:var(--navy-2)}
+  table{width:100%;border-collapse:collapse;min-width:560px}
+  th,td{padding:18px 22px;text-align:left;border-bottom:1px solid rgba(255,255,255,.1)}
+  th{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#9fb8c9;font-weight:700}
+  tr:last-child td{border-bottom:0}
+  td.price{font-family:Fraunces,serif;font-size:1.35rem;color:var(--gold-soft);white-space:nowrap}
+  td.price.alt{color:#bfe3ec;font-size:1.15rem}
+  td small{display:block;color:#9fb8c9;font-size:.82rem}
+  .fine{font-size:.9rem;color:#9fb8c9;margin-top:16px}
+  .bow{margin-top:44px;display:grid;grid-template-columns:auto 1fr;gap:24px;background:linear-gradient(135deg,rgba(226,169,59,.16),rgba(226,169,59,.04));border:1px solid rgba(243,199,108,.35);border-radius:var(--radius);padding:30px}
+  .bow .pct{font-family:Fraunces,serif;font-size:3rem;color:var(--gold-soft);line-height:1}
+  .bow .pct small{display:block;font-family:Manrope,sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-top:6px;color:#e9d6ad}
+  .bow p{color:#d6e4ee}
+  .incl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .incl{background:var(--navy-2);border-radius:var(--radius);padding:28px}
+  .incl h3{font-size:1.15rem;color:var(--gold-soft)}
+  .incl ul{list-style:none;margin-top:12px}
+  .incl li{padding:7px 0 7px 26px;position:relative;color:#d6e4ee;font-size:.96rem}
+  .incl li::before{content:"";position:absolute;left:2px;top:15px;width:12px;height:2px;background:var(--sea)}
+  .incl.yes li::before{content:"✓";background:none;color:var(--gold-soft);top:6px;width:auto;height:auto;font-weight:700}
+
+  /* schedule + booking */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .timeline{list-style:none;margin-top:24px;border-left:2px solid var(--sand-2)}
+  .timeline li{position:relative;padding:0 0 22px 26px}
+  .timeline li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--sea);border:2px solid var(--sand)}
+  .timeline b{display:block;color:var(--navy)}
+  .timeline span{color:var(--muted);font-size:.96rem}
+  .steps{list-style:none;counter-reset:s;margin-top:24px}
+  .steps li{counter-increment:s;position:relative;padding:0 0 20px 54px;color:var(--muted)}
+  .steps li b{color:var(--navy)}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-family:Fraunces,serif;font-weight:600}
+
+  /* good to know */
+  .gtk{background:var(--sand-2)}
+  .gtk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+  .gtk-item{background:var(--white);border-radius:var(--radius);padding:24px}
+  .gtk-item h3{font-size:1.08rem;color:var(--navy)}
+  .gtk-item p{font-size:.95rem;color:var(--muted)}
+
+  /* cta */
+  .cta{position:relative;color:var(--white);text-align:center;background:linear-gradient(180deg,rgba(11,37,53,.55),rgba(11,37,53,.85)),url(img/adel-dinner.jpg) center/cover no-repeat;padding:120px 0}
+  .cta h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+  .cta p{max-width:560px;margin:0 auto;opacity:.92;font-size:1.12rem}
+  .cta .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+  .cta .sig{margin-top:40px;font-family:Fraunces,serif;font-style:italic;font-size:1.15rem}
+  .cta .contact{margin-top:6px;font-size:.95rem;opacity:.85}
+  footer{background:var(--navy);color:#9fb8c9;font-size:.85rem;padding:28px 0;text-align:center}
+
+  @media (max-width:860px){
+    section{padding:64px 0}
+    .intro-grid,.crew-grid,.route-grid,.two,.greece-top{grid-template-columns:1fr;gap:28px}
+    .places{grid-template-columns:repeat(2,1fr)}
+    .places figure:last-child{grid-column:1/-1;aspect-ratio:16/10}
+    .pano-wide{aspect-ratio:2/1}
+    .day-grid,.specs{grid-template-columns:1fr 1fr}
+    .incl-grid,.gtk-grid{grid-template-columns:1fr}
+    .intro .photo{aspect-ratio:4/3}
+    .boat-grid .photo.wide{aspect-ratio:16/7}
+    .bow{grid-template-columns:1fr}
+    .hero{min-height:min(88vh,760px)}
+  }
+  @media (max-width:520px){
+    body{font-size:16px}
+    .day-grid{grid-template-columns:1fr}
+    .boat-grid{grid-template-columns:1fr}
+    th,td{padding:14px 12px}
+    table{min-width:0}
+    th:nth-child(2),td:nth-child(2){display:none}
+    td.price{font-size:1.15rem}
+    td.price.alt{font-size:1rem}
+  }
+  /* adel additions */
+  .crew-grid.three{grid-template-columns:repeat(3,1fr)}
+  .host{margin-top:28px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--navy-2);border-radius:var(--radius);padding:26px 28px}
+  .host .ini{width:64px;height:64px;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-family:Fraunces,serif;font-size:1.4rem;font-weight:600}
+  .host p{color:#d6e4ee}
+  .boat-grid.adel{grid-template-columns:repeat(3,1fr)}
+  .boat-grid.adel .photo{aspect-ratio:4/3}
+  .boat-grid.adel .photo.tall{grid-row:span 2;aspect-ratio:auto}
+  .compare{margin-top:44px;background:linear-gradient(135deg,rgba(226,169,59,.16),rgba(226,169,59,.04));border:1px solid rgba(243,199,108,.35);border-radius:var(--radius);padding:30px}
+  .compare p{color:#d6e4ee}
+  .compare a{color:var(--gold-soft)}
+  td.tbc{font-family:Fraunces,serif;font-size:1.15rem;color:#9fb8c9;font-style:italic;white-space:nowrap}
+  @media (max-width:860px){
+    .crew-grid.three{grid-template-columns:1fr}
+    .boat-grid.adel{grid-template-columns:1fr 1fr}
+    .boat-grid.adel .photo.tall{grid-row:auto;aspect-ratio:3/4}
+    .host{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .boat-grid.adel{grid-template-columns:1fr}
+    .boat-grid.adel .photo.tall{aspect-ratio:4/3}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Private offer · 2028 · Full service</span>
+    <h1>Greece, <em>fully crewed</em>.<br>You just enjoy it.</h1>
+    <p>One week aboard Adel, a brand-new Lagoon 55 catamaran with her own captain, chef and hostess. The islands, the food and the sea are yours. Everything else is taken care of.</p>
+    <div class="hero-meta">
+      <div><b>When</b>June or October 2028</div>
+      <div><b>Where</b>Cyclades · Saronic Gulf</div>
+      <div><b>From</b>Lavrion, 40 min from Athens Airport</div>
+    </div>
+    <a class="btn" href="#pricing">See dates &amp; prices</a>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div>
+      <div class="eyebrow">The idea</div>
+      <p class="big">A private villa that moves to a new bay every day.</p>
+      <p>On Adel you don't cook, you don't clean and you don't handle the lines. Your captain chooses the anchorage with the weather, your chef plans the menu around what you love and what the fishermen brought in, and your hostess makes sure the cabins are fresh and the drinks are cold.</p>
+      <p>Your only decisions: swim before or after breakfast, paddle to the beach or take the tender to the village, lunch at anchor or at a harbour taverna.</p>
+      <p><strong>Want to try the helm or help raise the sails? The captain will be glad to show you. Want to read a book on the flybridge all week? That's perfect too.</strong></p>
+    </div>
+    <div class="photo"><img src="img/adel-breakfast.jpg" alt="Breakfast served on deck: fresh bread, olives and Greek koulouri" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="greece">
+  <div class="wrap">
+    <div class="greece-top">
+      <div>
+        <div class="eyebrow">Why Greece</div>
+        <h2>The best sailing playground in Europe</h2>
+        <p class="lead">Thousands of islands, a few hours apart. Clear water, steady sun, and a sea that has been sailed for three thousand years.</p>
+        <p>In Greece the next island is almost always in sight. That means short, easy passages, a new harbour or bay every day, and plenty of time for swimming, exploring and long lunches. The water is so clear that you can watch the anchor settle on the sand five metres down.</p>
+        <p>Ashore, it is the Greece of postcards and of real life at once: whitewashed villages, fishermen mending nets, grandmothers selling honey, and tavernas where the owner tells you what came in on the boat that morning. Greeks call their hospitality <em>filoxenia</em>, "love of strangers", and on Adel you get it from a Greek crew.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>6,000</b><span>islands and islets, about 200 of them inhabited</span></div>
+        <div class="fact"><b>300</b><span>sunny days a year, give or take</span></div>
+        <div class="fact"><b>15 min</b><span>from the marina to the Temple of Poseidon at Cape Sounion</span></div>
+        <div class="fact"><b>2–4 h</b><span>typical passage from one island to the next</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-label="Panoramas from Greek sailing weeks">
+    <figure><img src="img/g-hydra.jpg" alt="Panorama of Hydra harbour" loading="lazy"><figcaption>Hydra harbour at golden hour, an island with no cars</figcaption></figure>
+    <figure><img src="img/g-bay.jpg" alt="Turquoise anchorage below a rocky headland" loading="lazy"><figcaption>Lunch stop: turquoise water, nobody else around</figcaption></figure>
+    <figure><img src="img/g-kythnos.jpg" alt="Kolona sandbar on Kythnos seen from a taverna" loading="lazy"><figcaption>Kolona, Kythnos: a sandbar between two bays</figcaption></figure>
+    <figure><img src="img/g-island.jpg" alt="Clear water around a small rocky island" loading="lazy"><figcaption>Anchored off a small island in the Saronic Gulf</figcaption></figure>
+    <figure><img src="img/g-cliffs.jpg" alt="Steep cliffs above a white pebble beach" loading="lazy"><figcaption>Cliffs and a pebble beach you can only reach by boat</figcaption></figure>
+    <figure><img src="img/g-sunset.jpg" alt="Sunset over a quiet anchorage" loading="lazy"><figcaption>Sunset at anchor, best seen from the flybridge</figcaption></figure>
+  </div>
+  <p class="strip-hint">← swipe for more →</p>
+  <div class="wrap">
+    <div class="places">
+      <figure><img src="img/g-sounion.jpg" alt="Temple of Poseidon at Cape Sounion" loading="lazy"><figcaption><b>Cape Sounion</b>Temple of Poseidon, right next to Lavrion</figcaption></figure>
+      <figure><img src="img/g-hydra-town.jpg" alt="Hydra town and harbour from above" loading="lazy"><figcaption><b>Hydra</b>Stone mansions and donkeys instead of cars</figcaption></figure>
+      <figure><img src="img/g-alley.jpg" alt="Narrow island alley with bougainvillea" loading="lazy"><figcaption><b>Island villages</b>Bougainvillea, alleys and evening walks</figcaption></figure>
+      <figure><img src="img/g-nafplio.jpg" alt="View over Nafplio from the Palamidi fortress" loading="lazy"><figcaption><b>Nafplio</b>Greece's first capital, seen from its fortress</figcaption></figure>
+      <figure><img src="img/g-beach.jpg" alt="A catamaran anchored off a hidden beach below cliffs" loading="lazy"><figcaption><b>Hidden beaches</b>Only reachable from the sea</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="crew">
+  <div class="wrap">
+    <div class="eyebrow">Your crew</div>
+    <h2>Three professionals, one job: your week</h2>
+    <p class="lead">Adel sails with a Greek crew of three. They have their own cabin, so the four guest cabins are all yours.</p>
+    <div class="crew-grid three">
+      <article class="card">
+        <div class="body">
+          <div class="role">Captain</div>
+          <h3>Panagiotis</h3>
+          <p>Graduate of the Merchant Marine Academy in Aspropyrgos. He served as navigation officer and second officer on merchant ships, has worked in yachting since 2017, and was first officer on a 50-metre motor yacht. He speaks Greek and English and knows where to find the quiet bay when the wind picks up.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="body">
+          <div class="role">Chef</div>
+          <h3>Michalis</h3>
+          <p>Panagiotis's classmate from the naval academy, so a second qualified seaman on board. After his years at sea he became a professional chef. His speciality is traditional Greek cooking with a modern twist. Ask him for his <em>moussaka spring rolls</em>.</p>
+          <p class="quote">Menus are planned with you before the trip, including any diets or allergies.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="body">
+          <div class="role">Hostess</div>
+          <h3>Your hostess</h3>
+          <p>She looks after your comfort through the week: cabins made up every day, fresh towels, breakfast on deck, cocktails at sunset, and all the small things you'll only notice because you never have to think about them.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Life on board</div>
+    <h2>What a day looks like</h2>
+    <div class="day-grid">
+      <div class="step"><div class="time">Morning</div><p>Swim off the platform while the hostess sets breakfast on deck: fresh bread, fruit, Greek yoghurt, Nespresso coffee.</p></div>
+      <div class="step"><div class="time">Late morning</div><p>The crew raises anchor and sails 2–4 hours to the next island. Join them at the helm, or stay on the sun loungers.</p></div>
+      <div class="step"><div class="time">Afternoon</div><p>Chef's lunch at anchor, then snorkelling, paddling, or a tender ride to a beach or village.</p></div>
+      <div class="step"><div class="time">Evening</div><p>Sundowners on the flybridge, then dinner by Michalis under the stars, or a harbour taverna if you feel like going ashore.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="banner">
+  <div class="wrap">
+    <blockquote>"The only thing you have to plan this week is which side of the boat to swim from."<cite>Life aboard Adel</cite></blockquote>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The yacht</div>
+    <h2>Adel, Lagoon 55 catamaran</h2>
+    <p class="lead">Built in 2023, with interiors by designer Erika Voith. Four identical double cabins, each with its own bathroom, a flybridge with a summer kitchen, and a hydraulic swim platform that lowers into the sea like a private beach.</p>
+    <div class="specs">
+      <div class="spec"><b>55 ft</b><span>16.56 m long, 9 m wide</span></div>
+      <div class="spec"><b>4</b><span>double cabins, all en suite</span></div>
+      <div class="spec"><b>8</b><span>guests + crew of 3</span></div>
+      <div class="spec"><b>2023</b><span>built in France</span></div>
+    </div>
+    <div class="boat-grid adel">
+      <div class="photo wide"><img src="img/adel-salon.jpg" alt="Bright saloon with dining table and panoramic windows" loading="lazy" style="object-position:center 80%"></div>
+      <div class="photo tall"><img src="img/adel-cabin-2.jpg" alt="Guest cabin with double bed and artwork" loading="lazy"></div>
+      <div class="photo"><img src="img/adel-cabin.jpg" alt="Double cabin with hand-sewn bedding" loading="lazy"></div>
+      <div class="photo"><img src="img/adel-galley.jpg" alt="Galley with oven, gas hob and coffee machine" loading="lazy"></div>
+      <div class="photo"><img src="img/adel-aft.jpg" alt="Covered aft cockpit with dining table" loading="lazy"></div>
+      <div class="photo"><img src="img/adel-detail.jpg" alt="Cabin detail: cushions and gilded artwork" loading="lazy"></div>
+    </div>
+    <div class="gtk-grid" style="margin-top:28px">
+      <div class="gtk-item"><h3>Comfort</h3><p>Four en-suite cabins with electric toilets, built-in wardrobes and hand-sewn bedding. Generator, solar panels and a watermaker for fresh water all week.</p></div>
+      <div class="gtk-item"><h3>Deck &amp; flybridge</h3><p>Covered cockpit dining for everyone, a foredeck lounge with shade, and a flybridge with sun pads, a big table and its own summer kitchen.</p></div>
+      <div class="gtk-item"><h3>Tender &amp; platform</h3><p>A 4.2 m tender with a 60 hp engine for beach and village trips. The hydraulic stern platform lowers to just above or below the water: the easiest swim of your life.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="routes">
+  <div class="wrap">
+    <div class="eyebrow">Where we'll sail</div>
+    <h2>Two routes, one week</h2>
+    <p class="lead">Both start and finish at Olympic Marina, Lavrion. The captain sets the final route with the weather and your wishes: more islands, or more lazy days at anchor.</p>
+    <div class="route-grid">
+      <div class="route">
+        <span class="badge">Best in June</span>
+        <h3>Cyclades</h3>
+        <div class="path">Lavrion → Kea → Kythnos → Serifos / Sifnos → Syros → Lavrion</div>
+        <p>Classic Greek islands with whitewashed villages, wild beaches and some real open-water sailing. Sifnos is famous for its food, a good match for a chef on board.</p>
+      </div>
+      <div class="route">
+        <span class="badge">Ideal in October</span>
+        <h3>Saronic &amp; Argolic Gulf</h3>
+        <div class="path">Lavrion → Aegina → Poros → Hydra → Spetses → Nafplio → Lavrion</div>
+        <p>Sheltered water, historic harbours, Hydra with no cars and only donkeys, and Venetian Nafplio. Calm, short passages and long, warm autumn days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="eyebrow">Dates &amp; prices</div>
+    <h2>Choose your week</h2>
+    <p class="lead">Saturday to Saturday. Adel is chartered privately as a whole yacht with her crew, for up to 8 guests in 4 double cabins.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Week</th><th>Sea / air</th><th>Whole yacht</th><th>Per person (8 guests)</th></tr></thead>
+        <tbody>
+          <tr><td>3 – 10 June 2028<small>Early summer</small></td><td>22 °C / 27 °C</td><td class="tbc">doplnit</td><td class="tbc">doplnit</td></tr>
+          <tr><td>10 – 17 June 2028<small>Early summer</small></td><td>23 °C / 28 °C</td><td class="tbc">doplnit</td><td class="tbc">doplnit</td></tr>
+          <tr><td>17 – 24 June 2028<small>Summer</small></td><td>23 °C / 29 °C</td><td class="tbc">doplnit</td><td class="tbc">doplnit</td></tr>
+          <tr><td>7 – 14 October 2028<small>Golden autumn</small></td><td>23 °C / 24 °C</td><td class="tbc">doplnit</td><td class="tbc">doplnit</td></tr>
+          <tr><td>14 – 21 October 2028<small>Golden autumn</small></td><td>22 °C / 23 °C</td><td class="tbc">doplnit</td><td class="tbc">doplnit</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">Temperatures are typical averages. The final price is confirmed with the yacht's owner when you book.</p>
+
+    <div class="incl-grid">
+      <div class="incl yes">
+        <h3>Included</h3>
+        <ul>
+          <li>One week on Adel, exclusively for your group</li>
+          <li>Captain, chef and hostess</li>
+          <li>Daily cabin service, bed linen &amp; towels, beach towels</li>
+          <li>Tender with 60 hp engine, swim platform</li>
+          <li>Final cleaning</li>
+          <li>Route and menu planning before the trip</li>
+        </ul>
+      </div>
+      <div class="incl">
+        <h3>Provisioning fund · paid in advance</h3>
+        <ul>
+          <li>Food and drinks on board, chosen with you before the trip</li>
+          <li>Fuel, marina and harbour fees</li>
+          <li>Settled transparently at the end of the week, unused balance returned</li>
+        </ul>
+      </div>
+      <div class="incl">
+        <h3>Not included</h3>
+        <ul>
+          <li>Flights to Athens (ATH)</li>
+          <li>Travel insurance</li>
+          <li>Transfer from Athens Airport to Lavrion (we're happy to arrange it)</li>
+          <li>Restaurant dinners ashore</li>
+          <li>Crew gratuity (customary, at your discretion)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Ready to be looked after?</h2>
+    <p>Pick your week and send us a message. We are happy to answer any questions on a call.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:amechura@outlook.cz?subject=Adel%202028%20%E2%80%93%20Greece%2C%20fully%20crewed">Send an email</a>
+      <a class="btn ghost" href="https://wa.me/420605206526" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="sig">Looking forward to welcoming you aboard Adel</div>
+    <div class="contact">amechura@outlook.cz · +420 605 206 526</div>
+  </div>
+</section>
+
+<footer>
+  Adel · Lagoon 55 · Olympic Marina, Lavrion, Greece · Private offer for 2028
+</footer>
+
+</body>
+</html>
