@@ -13,6 +13,8 @@ This isn't a cruise and it isn't a hotel on water.
 
 For one week you join the crew of SoulMate. You help with the lines when we anchor, take the helm on open water, cook dinner together in the galley, swim off the stern before breakfast, and keep the boat tidy, the way every real crew does. Our part is to keep you safe, handle the seamanship, and take you to the most beautiful places in Greece: quiet bays with turquoise water, whitewashed island villages, harbour tavernas where the fish was caught that morning.
 
+Never sailed before? No problem: we teach you everything on the way. And if you'd rather spend an afternoon on the trampoline with a book, that's part of crew life too.
+
 You go home with a tan, and with the feeling that you actually *sailed* Greece.
 
 ## Your crew
@@ -39,6 +41,12 @@ Classic Greek islands with whitewashed villages, wild beaches, and real open-wat
 **Option B – Saronic & Argolic Gulf (ideal in October)**
 Lavrion → Aegina → Poros → Hydra (no cars, only donkeys) → Spetses → Nafplio → Lavrion.
 Sheltered water, historic harbours, and a gentler week, good if some of the group are new to sailing.
+
+## The boat
+
+- **Comfort:** four double cabins, each with its own bathroom and shower. Watermaker and solar panels for fresh water and power at anchor, heating for October nights.
+- **Deck & flybridge:** shaded cockpit table for the whole crew, flybridge next to the helm, and the big trampoline between the bows.
+- **Dinghy & toys:** dinghy with outboard, kayak, paddle board, snorkelling gear; stern steps straight into the sea and a fresh-water shower.
 
 ## Dates – choose one week (Saturday to Saturday)
 
@@ -78,7 +86,9 @@ Everything else is the same as for the main cabins, including the shared kitty o
 
 ### Not included
 - Flights to Athens (ATH) and travel insurance
-- Taxi from Athens Airport to Lavrion (~€50–60 per car, about 40 min)
+- Taxi from Athens Airport to Lavrion (~€50–60 per car, about 40 min; we're happy to arrange it)
+
+> **Rather be looked after the whole week?** Same islands, same dates, from the same marina: our sister yacht **Adel** (Lagoon 55) with her own captain, chef and hostess. See the full-service offer: https://adel-sail-greece.pages.dev
 
 ## Schedule
 
@@ -103,6 +113,7 @@ Payment in EUR by international bank transfer (IBAN) or Revolut. We send payment
 - **Entry to Europe:** US citizens enter Greece visa-free (Schengen, up to 90 days). Check whether the new ETIAS travel authorisation applies to your trip date.
 - **Luggage:** **soft bags only**, no hard suitcases. Space on a boat is limited.
 - **Experience:** none needed. You only need to be able to swim and be happy to pitch in.
+- **Food & diets:** we plan the menu together before the trip, so tell us about any diets or allergies. Breakfast and some dinners are cooked on board, other evenings belong to the harbour tavernas.
 - **The one rule on board:** leave politics and bad moods on shore. Everything else is welcome.
 
 ---

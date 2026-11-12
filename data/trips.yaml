@@ -131,6 +131,39 @@ trips:
     naklady_os_eur: 350
     pozvanka: trips/2026-10-30-smisena.md
 
+  # === 2027 ===
+
+  - id: 2027-05-15-lavrion-rhodos
+    nazev: "Z Lavrionu na Rhodos – přeplavba přes Kyklády"
+    typ: dovolena              # upřesnit
+    od: 2027-05-15
+    do: 2027-05-29             # 2 týdny, jednosměrná (cíl Rhodos)
+    destinace: Lavrion → Kyklády → Rhodos (trasa doplnit)
+    kapacita: 10
+    obsazenost: 0
+    stav: otevreno
+    cena_kajuta_eur: null      # TODO doplnit
+    naklady_os_eur: null       # TODO doplnit (lodní kasa za 2 týdny)
+    pozvanka: trips/2027-05-15-lavrion-rhodos.md
+    web: web/offers/2027-05-15-lavrion-rhodos   # nasazení: web/offers/deploy.sh 2027-05-15-lavrion-rhodos
+    url: null                  # po nasazení: https://plavba-lavrion-rhodos-2027.pages.dev
+    poznamka: Navazuje 2027-06-12-rhodos-lavrion (loď je mezi 29. 5. a 12. 6. na Rhodu – upřesnit)
+
+  - id: 2027-06-12-rhodos-lavrion
+    nazev: "Z Rhodu do Lavrionu – zpáteční přeplavba"
+    typ: dovolena              # upřesnit
+    od: 2027-06-12
+    do: 2027-06-26             # 2 týdny, jednosměrná (start Rhodos)
+    destinace: Rhodos → ostrovy → Lavrion (trasa doplnit)
+    kapacita: 10
+    obsazenost: 0
+    stav: otevreno
+    cena_kajuta_eur: null      # TODO doplnit
+    naklady_os_eur: null       # TODO doplnit
+    pozvanka: trips/2027-06-12-rhodos-lavrion.md
+    web: web/offers/2027-06-12-rhodos-lavrion   # nasazení: web/offers/deploy.sh 2027-06-12-rhodos-lavrion
+    url: null                  # po nasazení: https://plavba-rhodos-lavrion-2027.pages.dev
+
   # === 2028 ===
 
   - id: 2028-usa-offer
@@ -149,6 +182,8 @@ trips:
     honorar_posadka_den_eur: 180  # kapitán i guide, každý 180 €/den × 7 dní = 2 520 € → 420 € na hosta (6 hostů)
     poznamka: Ceny podle ceníku 2026 bez slevy pro majitele; ověřit ceník 2028 u Multihull Yachting
     pozvanka: trips/2028-usa-offer.md
+    web: web/offers/2028-usa          # nasazení: web/offers/deploy.sh 2028-usa
+    url: https://soulmate-sail-greece.pages.dev
   - id: 2028-usa-offer-adel
     nazev: "Greece, Fully Crewed – full-service varianta pro klienta z USA (Adel)"
     typ: soukroma
@@ -161,3 +196,5 @@ trips:
     cena_lod_tyden_eur: null    # TODO doplnit od Altumare (cena za loď s posádkou + APA/provisioning)
     poznamka: Full service – kapitán Panagiotis, kuchař Michalis, hosteska. Ceny v nabídce zatím "doplnit"; Tonda ani Richard v nabídce nevystupují.
     pozvanka: trips/2028-usa-offer-adel.md
+    web: web/offers/2028-usa-adel     # nasazení: web/offers/deploy.sh 2028-usa-adel
+    url: https://adel-sail-greece.pages.dev

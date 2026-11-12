@@ -76,6 +76,29 @@ boatai/
 4. Spustit `mkdocs serve` pro náhled
 5. Git push → GitHub Pages se aktualizuje automaticky
 
+## Nabídky a pozvánky (web/offers/)
+
+One-page pozvánky na plavby i soukromé nabídky pro klienty (mimo MkDocs), každá na vlastním Cloudflare Pages projektu.
+Postup: skill `nabidka`. Web se přesouvá na Cloudflare, plán a stav: `doc/plan/web-cloudflare.md`.
+
+```
+web/offers/
+├── _shared/offer.css     # společný design všech nabídek (barvy, sekce, tabulky, galerie)
+├── _shared/img/          # společné fotky: Řecko (g-*), život na lodi (b-*), SoulMate
+├── deploy.sh             # ./deploy.sh <nabídka> [--dry] → Cloudflare Pages
+└── <nabídka>/            # např. 2028-usa (SoulMate), 2028-usa-adel (Adel)
+    ├── index.html        # obsah + jen page-specific CSS (pozadí hero/cta)
+    ├── img/              # fotky jen této nabídky
+    └── .pages-project    # název CF Pages projektu (→ <projekt>.pages.dev)
+```
+
+- Sdílené věci odkazuj přes `../_shared/…`; `deploy.sh` je při nasazení zkopíruje do `shared/`
+  a zkontroluje, že žádný odkaz nechybí. Opakovaně použitelné fotky patří do `_shared/img/`, ne do nabídky.
+- Ke každé nabídce existuje markdown verze v `trips/` a záznam v `data/trips.yaml` (`web:`, `url:`).
+  Změnu obsahu dělej v obou.
+- SoulMate (plavba jako posádka) a Adel (full service) se na sebe navzájem odkazují boxem „compare".
+- Nová nabídka: zkopíruj nejbližší existující složku, smaž nepotřebné `img/`, změň `.pages-project`.
+
 ## Klíčové soubory
 
 - `data/trips.yaml` — hlavní evidence plaveb, posádky, plateb

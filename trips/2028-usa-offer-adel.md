@@ -59,6 +59,8 @@ Lagoon 55, built 2023, interiors by Erika Voith. 16.56 m × 9 m. 4 identical dou
 ### Not included
 - Flights to Athens, travel insurance, airport transfer (can be arranged), restaurants ashore, crew gratuity (customary)
 
+> **Would you rather sail her yourselves?** Same islands, same dates, from the same marina: **SoulMate** (Lagoon 450F), where you join the crew with a captain and local guide by your side. See the sail-as-crew offer: https://soulmate-sail-greece.pages.dev
+
 ## Schedule
 
 - **Saturday afternoon:** transfer to Lavrion, welcome drink, the crew has already shopped
